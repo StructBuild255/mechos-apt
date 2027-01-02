@@ -1,0 +1,6 @@
+Archive: stable
+Component: main
+Origin: StructBuild255
+Label: MechOS
+Architecture: amd64
+Description: MechOS Open-Source Industrial Automation APT Repository

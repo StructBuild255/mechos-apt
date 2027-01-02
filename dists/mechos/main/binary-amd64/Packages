@@ -1,0 +1,398 @@
+Package: mech-cap-basic
+Version: 0.11.0
+Architecture: amd64
+Depends: valkey-server, systemd, libsqlite3-0
+Maintainer: StructBuild255 <StructBuild255@users.noreply.github.com>
+Priority: optional
+Section: electronics
+Filename: pool/main/m/mech-cap-basic/mech-cap-basic_0.11.0_amd64.deb
+Size: 478732
+SHA256: 3f19bdadbd1aec1b06e8c8f8434e225a3739b1067642d78020a7e1a8ec6b1fe1
+SHA1: 93b819b20f507b679e96eba97cdf7bcb0c3c7c8e
+MD5sum: 6b5cac229ee4ac6fd6bf9dec47209370
+Description: MechOS dormant Mech-BASIC Function-Block IDE & Mech-IR compiler
+ Compiled Dlang x86-64-v2 (zero-AVX) Stage 4 Function-Block cartridge editor
+ and plain-text JSON Mech-IR compiler installed dormant under /usr/lib/mechos/bin/.
+
+Package: mech-cap-bob
+Version: 0.11.0
+Architecture: amd64
+Depends: valkey-server, systemd, libsqlite3-0
+Maintainer: StructBuild255 <StructBuild255@users.noreply.github.com>
+Priority: optional
+Section: electronics
+Filename: pool/main/m/mech-cap-bob/mech-cap-bob_0.11.0_amd64.deb
+Size: 704544
+SHA256: ddad6c0c09d50a1f9a814a324d3ac2828f86be3126b0035566dcf7d4d10ea0c8
+SHA1: 07f70ef49dc3417cf47c1443f68b5b0e08adde11
+MD5sum: 6e6087561cec2a998a48de8af14d365b
+Description: MechOS dormant BOB symbolic core, working-memory intent engine & @AiCallable gatekeeper
+ Compiled Dlang x86-64-v2 (zero-AVX) Stage 4 deterministic symbolic math/metrology
+ engine, 60s working-memory slot resolver, CiA-402 knowledge cartridge reader,
+ Stage-0 safety reflexes, and 15s same-speaker STAGE_CONFIRM gatekeeper.
+
+Package: mech-cap-can
+Version: 0.11.0
+Architecture: amd64
+Depends: valkey-server, systemd, iproute2
+Maintainer: StructBuild255 <StructBuild255@users.noreply.github.com>
+Priority: optional
+Section: electronics
+Filename: pool/main/m/mech-cap-can/mech-cap-can_0.11.0_amd64.deb
+Size: 468340
+SHA256: fb17e8d6ef182a4226a1c4d4b3dad4dfcac5a9f16a73c8499344c7e7d24d7708
+SHA1: 26cd76b7b8fceb8f8c863a508b02a52c32a40d6a
+MD5sum: 5ab26009c65092dce313a1f2051e28f8
+Description: MechOS dormant configurable CAN Bus & SAE J1939 PGN/SPN capability
+ Compiled Dlang x86-64-v2 (zero-AVX) multi-instance SocketCAN & slcan transceiver
+ supporting SAE J1939 29-bit PGN/SPN decoding, TP.BAM reassembly, and Listen-Only safety.
+
+Package: mech-cap-chat
+Version: 0.11.0
+Architecture: amd64
+Depends: valkey-server, systemd, libsqlite3-0
+Maintainer: StructBuild255 <StructBuild255@users.noreply.github.com>
+Priority: optional
+Section: electronics
+Filename: pool/main/m/mech-cap-chat/mech-cap-chat_0.11.0_amd64.deb
+Size: 548360
+SHA256: d7219c5e6fc0cc38bdeccf24dbc466a713096e7159516ab1b34419450f109407
+SHA1: 2f83b44833f8855817cccca523971efebb3f1d96
+MD5sum: fc9eab79ff0b18a86d81a2fb2e409de9
+Description: MechOS dormant multi-turn offline neuro-symbolic chat workspace & mech-chat CLI
+ Compiled Dlang x86-64-v2 (zero-AVX) Stage 4 persistent SQLite WAL conversation daemon,
+ passive Live Intercom mirror, Smoked-Glass /app/chat UI, and standalone /usr/bin/mech-chat
+ CLI routing strictly through mech-cap-bob for fail-closed hardware safety.
+
+Package: mech-cap-desktop
+Version: 0.11.0
+Architecture: amd64
+Depends: valkey-server, systemd
+Maintainer: StructBuild255 <StructBuild255@users.noreply.github.com>
+Priority: optional
+Section: x11
+Filename: pool/main/m/mech-cap-desktop/mech-cap-desktop_0.11.0_amd64.deb
+Size: 399164
+SHA256: 080cd90cb7a3382762427297fca9e5453a2df0433929389b7b50ea8f7bcb1795
+SHA1: 01985c1edc8d2dcc0c073d3c6341ebf80fa1908f
+MD5sum: 61ffec8dbb22088460851fc81a89699e
+Description: MechOS dormant Stage 4 3-mode local display controller & Phosh shop shell
+ Compiled Dlang x86-64-v2 (zero-AVX) singleton display controller supporting zero-SSH
+ HEADLESS, KIOSK (/app/gui), and DESKTOP (MechOS Phosh) switching, dark wallpaper,
+ curated shop-floor .desktop launchers, gschema defaults, and managed phoc.ini layout.
+
+Package: mech-cap-engine
+Version: 0.11.0
+Architecture: amd64
+Depends: valkey-server, systemd
+Maintainer: StructBuild255 <StructBuild255@users.noreply.github.com>
+Priority: optional
+Section: electronics
+Filename: pool/main/m/mech-cap-engine/mech-cap-engine_0.11.0_amd64.deb
+Size: 425452
+SHA256: 4dcceaa545a1b51c8337c8c8760cce4b2f9b51bd695ae6a374a588cc771018a7
+SHA1: 149e4a8fde042969fa4a9963e73e07535e8fedcb
+MD5sum: cf23137b47f471376033ffa6b7251639
+Description: MechOS dormant pure Valkey Function-Block & Mech-IR execution engine
+ Compiled Dlang x86-64-v2 (zero-AVX) Stage 3 pure Valkey Mech-IR runner installed
+ dormant under /usr/lib/mechos/bin/ and activated on demand via mech-studiod.
+
+Package: mech-cap-gpio-boxpc5000
+Version: 0.11.0
+Architecture: amd64
+Depends: valkey-server, systemd
+Maintainer: StructBuild255 <StructBuild255@users.noreply.github.com>
+Priority: optional
+Section: electronics
+Filename: pool/main/m/mech-cap-gpio-boxpc5000/mech-cap-gpio-boxpc5000_0.11.0_amd64.deb
+Size: 383860
+SHA256: 456d11f2dd24814592cd91b71ad7e0ce830ac21bc2c2785203a3975f42f98f45
+SHA1: de3aaa9ad755d8dd0a8f248d3551286afcfb26ee
+MD5sum: 305bbd9ed5acbb09fffd7e2a8f50ed21
+Description: MechOS dormant Dell Box PC 5000 NCT6793D Super-I/O GPIO capability
+ Compiled Dlang x86-64-v2 (zero-AVX) singleton hardware GPIO daemon verifying
+ Dell Embedded Box PC 5000 DMI + NCT6793D 0xD12x chip ID before LPC I/O.
+
+Package: mech-cap-gpio-egw3001
+Version: 0.11.0
+Architecture: amd64
+Depends: valkey-server, systemd
+Maintainer: StructBuild255 <StructBuild255@users.noreply.github.com>
+Priority: optional
+Section: electronics
+Filename: pool/main/m/mech-cap-gpio-egw3001/mech-cap-gpio-egw3001_0.11.0_amd64.deb
+Size: 410772
+SHA256: 1b33d2ec54ab8c66e420f1a2b25a48662ba86304cf44d8397414cee4a52c9b75
+SHA1: 56b95e8a5dc1701864304cd0f140b8b3548da0f5
+MD5sum: f9b36d4879e1ddd51047e7c565e4418a
+Description: MechOS dormant Dell Edge Gateway 3001 AD5593R I2C GPIO/ADC capability
+ Compiled Dlang x86-64-v2 (zero-AVX) singleton hardware GPIO/ADC daemon verifying
+ Dell Edge Gateway 3001 DMI before touching I2C or IIO sensors.
+
+Package: mech-cap-gpio-karbon300
+Version: 0.11.0
+Architecture: amd64
+Depends: valkey-server, systemd
+Maintainer: StructBuild255 <StructBuild255@users.noreply.github.com>
+Priority: optional
+Section: electronics
+Filename: pool/main/m/mech-cap-gpio-karbon300/mech-cap-gpio-karbon300_0.11.0_amd64.deb
+Size: 404064
+SHA256: 82c40e74846c8eb092c06e1ed071b61ae14b6b34e79226b55b46182975443963
+SHA1: 2b22c1c90fc14eb597a36e8d922cf8c6c59281f1
+MD5sum: f6f28af6c85274dc47f6656a3e23aa11
+Description: MechOS dormant OnLogic Karbon 300 isolated DIO & MCU capability
+ Compiled Dlang x86-64-v2 (zero-AVX) singleton isolated Digital I/O daemon verifying
+ OnLogic Karbon 300 DMI and STM32 MCU version handshake before opening /dev/ttyACM*.
+
+Package: mech-cap-gui
+Version: 0.11.0
+Architecture: amd64
+Depends: valkey-server, systemd
+Maintainer: StructBuild255 <StructBuild255@users.noreply.github.com>
+Priority: optional
+Section: electronics
+Filename: pool/main/m/mech-cap-gui/mech-cap-gui_0.11.0_amd64.deb
+Size: 398420
+SHA256: 985c07b48bf205c7a34a88e39e3886f01bb6729383fc8279074e3edcb9aa3c3e
+SHA1: 9cd43414d42b8901522ca2c4e7a6063f0d75f99b
+MD5sum: fcebaa25904a336ce57b580a72f8fe00
+Description: MechOS dormant visual HMI/GUI builder & dual-target layout capability
+ Compiled Dlang x86-64-v2 (zero-AVX) singleton HMI layout store and virtual
+ operator tag daemon powering the :8080 visual builder, /app/gui, and Raylib.
+
+Package: mech-cap-intercom
+Version: 0.11.0
+Architecture: amd64
+Depends: valkey-server, systemd
+Recommends: libqt5core5t64 | libqt5core5a, libqt5network5t64 | libqt5network5, libqt5sql5t64 | libqt5sql5, libqt5sql5-sqlite, libqt5xml5t64 | libqt5xml5, libqt5dbus5t64 | libqt5dbus5, libopus0, libprotobuf32t64, libavahi-compat-libdnssd1, libcap2, libssl3t64 | libssl3
+Maintainer: StructBuild255 <StructBuild255@users.noreply.github.com>
+Priority: optional
+Section: comm
+Filename: pool/main/m/mech-cap-intercom/mech-cap-intercom_0.11.0_amd64.deb
+Size: 779428
+SHA256: e6bb8e9b6581d61b829b27397d95155202d6b29ed445273d70cea6c697c30e9a
+SHA1: 3995e6d3fb958c6670a10a6b817ebc81e65599cd
+MD5sum: a0338c753daba9e61f588b4dba9948b1
+Description: MechOS dormant Murmur 1.5.735 VoIP server & DeepFilterNet3 DSP mixer capability
+ Compiled x86-64-v2 (zero-AVX) Murmur 1.5.735 server binary with embedded
+ DeepFilterNet3 LADSPA mixer hook plus Dlang singleton control capability
+ providing live Pre/Post-Gain, attenuation ceiling, soft-limiter, and per-caller trim.
+
+Package: mech-cap-neural
+Version: 0.11.0
+Architecture: amd64
+Depends: valkey-server, systemd
+Maintainer: StructBuild255 <StructBuild255@users.noreply.github.com>
+Priority: optional
+Section: electronics
+Filename: pool/main/m/mech-cap-neural/mech-cap-neural_0.11.0_amd64.deb
+Size: 443896
+SHA256: 268497ba59a381a1737820b217b723ff1ed9ca645e7a6ca601262dd382fd43b8
+SHA1: 0234cd3d5b20a02199ae7a734715c35e16fd1c60
+MD5sum: 95b312c27aaa7a9f753ca844317075df
+Description: MechOS dormant air-gapped pooled-GPU LLM sidecar for two-pass neuro-symbolic BOB
+ Compiled Dlang x86-64-v2 (zero-AVX) Stage 4 air-gapped neural sidecar supervising
+ 127.0.0.1:12089 llama-server under IPAddressDeny=any / IPAddressAllow=localhost with
+ automatic RDNA1 Mesa RADV Gemma-4 flash-attention guard and zero hardware write paths.
+
+Package: mech-cap-parport
+Version: 0.11.0
+Architecture: amd64
+Depends: valkey-server, systemd
+Maintainer: StructBuild255 <StructBuild255@users.noreply.github.com>
+Priority: optional
+Section: electronics
+Filename: pool/main/m/mech-cap-parport/mech-cap-parport_0.11.0_amd64.deb
+Size: 407708
+SHA256: b045a1e80a518f5d186286421b42eae559cff72a11b35bdbdf63906403ca1ec6
+SHA1: 5756b292c5aa237992a3b60659d2559c0b474b7b
+MD5sum: 9a20a48f07f2936576a984b595c6525f
+Description: MechOS dormant configurable DB25 parallel port DIO & encoder capability
+ Compiled Dlang x86-64-v2 (zero-AVX) multi-instance Linux ppdev (/dev/parport*) DB25
+ controller supporting 12-Out/5-In, 4-Out/13-In PS/2 Byte mode, debounce, and quadrature.
+
+Package: mech-cap-ports
+Version: 0.11.0
+Architecture: amd64
+Depends: valkey-server, systemd, iproute2
+Suggests: dnsmasq
+Maintainer: StructBuild255 <StructBuild255@users.noreply.github.com>
+Priority: optional
+Section: admin
+Filename: pool/main/m/mech-cap-ports/mech-cap-ports_0.11.0_amd64.deb
+Size: 458552
+SHA256: 67b5bf451769f23647401595dd5090540721195a6717df078ea26c5b8829a55f
+SHA1: 4d6eb085bfd7a48305633a1b3f8f1de84cf7e0cd
+MD5sum: 99d086b3cc032e2c2ee698b0f1dbdc37
+Description: MechOS dormant Stage 1 Hardware & Port Configurator capability
+ Compiled Dlang x86-64-v2 (zero-AVX) singleton capability managing secondary
+ Ethernet NIC roles, field DHCP leases, physical serial/parallel/I2C/CAN/Super-I/O
+ port discovery, and cross-daemon port claims with Shop LAN lockout protection.
+
+Package: mech-cap-serial
+Version: 0.11.0
+Architecture: amd64
+Depends: valkey-server, systemd
+Maintainer: StructBuild255 <StructBuild255@users.noreply.github.com>
+Priority: optional
+Section: electronics
+Filename: pool/main/m/mech-cap-serial/mech-cap-serial_0.11.0_amd64.deb
+Size: 451636
+SHA256: bf40ad3c6a6f4905aa8cc2054282f7e27b266e26616b83d3f475a625eff38e4c
+SHA1: ba92d67572608e0dc2d6628406912dc419ea239c
+MD5sum: 5d0a9b3a4f9ae7acd48e3a67408b9e89
+Description: MechOS dormant decoupled RS-232/422/485 & Modbus-RTU / ASCII capability
+ Compiled Dlang x86-64-v2 (zero-AVX) multi-instance dual-clock serial transceiver
+ supporting Linux TIOCSRS485 RTS control, Modbus-RTU polling & priority writes,
+ ASCII key=value parsing, and Raw Hex framing.
+
+Package: mech-cap-servo-mbtcp
+Version: 0.11.0
+Architecture: amd64
+Depends: valkey-server, systemd
+Maintainer: StructBuild255 <StructBuild255@users.noreply.github.com>
+Priority: optional
+Section: electronics
+Filename: pool/main/m/mech-cap-servo-mbtcp/mech-cap-servo-mbtcp_0.11.0_amd64.deb
+Size: 403528
+SHA256: 32eb58c86b5bbbcbd0555788d6cfaaa66f61d2384a4e873b465e09f2a7857c1e
+SHA1: 6f7553a6581f305f49471ac5b0b2ad5e722ca132
+MD5sum: fbec811b4b49d35492a36715cf0a4406
+Description: MechOS dormant Stage 1 per-axis Modbus TCP servo daemon & Baldor e100 bridge
+ Compiled Dlang x86-64-v2 (zero-AVX) multi-instance 250 Hz (4 ms) GC-detached servo
+ capability supporting Baldor MicroFlex e100 MECH_E100_V1 (FC 0x17 + FC 0x10/0x03 fallback),
+ phase-staggered 12-axis SERVO_LAN slots, 150 ms jog deadman, and VIRTUAL_AXIS SIL.
+
+Package: mech-cap-sync
+Version: 0.11.0
+Architecture: amd64
+Depends: valkey-server, systemd
+Maintainer: StructBuild255 <StructBuild255@users.noreply.github.com>
+Priority: optional
+Section: net
+Filename: pool/main/m/mech-cap-sync/mech-cap-sync_0.11.0_amd64.deb
+Size: 422348
+SHA256: 9c6bd50b6ed827153e8b9792c3e56c1e71c9b88f0684eaa0f0282fdc94beb070
+SHA1: eaf90b52e03375db993c32a6f87722c0d257500f
+MD5sum: 156e83e0efa618d02e4561154e0edd16
+Description: MechOS dormant Stage 2 configurable Valkey synchronizer & peer coordinator
+ Compiled Dlang x86-64-v2 (zero-AVX) singleton daemon keeping valkey-server bound
+ strictly to 127.0.0.1:6379 while synchronizing approved peers via <peer>__<inst>
+ prefixing, catalog_rev digests, inbound boundaries, and cell_voice_owner locks.
+
+Package: mech-cap-tts
+Version: 0.11.0
+Architecture: amd64
+Depends: valkey-server, systemd, libssl3t64 | libssl3, libopus0, espeak-ng
+Maintainer: StructBuild255 <StructBuild255@users.noreply.github.com>
+Priority: optional
+Section: sound
+Filename: pool/main/m/mech-cap-tts/mech-cap-tts_0.11.0_amd64.deb
+Size: 475516
+SHA256: bd7b32967d54bf893ea838777f420865acd1cdffa28a0f8d0e0ef03bb2755174
+SHA1: 4d0b1e7af5aa236ad2b916e89ef45add2b2712ee
+MD5sum: 7f781854808a13b4e38b71155fd15b16
+Description: MechOS dormant BOB Voice & Avionics Earcon TTS mouthpiece (Valkey -> Mumble)
+ Compiled Dlang x86-64-v2 (zero-AVX) Stage 4 speech output capability tailing
+ mechos:bob:responses into Murmur :64738 with warm persistent Piper ONNX (0 MiB VRAM),
+ zero-AVX eSpeak-NG radio biquad fallback, procedural 48 kHz earcons, and <40ms barge-in.
+
+Package: mech-cap-utils
+Version: 0.11.0
+Architecture: amd64
+Depends: valkey-server, systemd
+Maintainer: StructBuild255 <StructBuild255@users.noreply.github.com>
+Priority: optional
+Section: electronics
+Filename: pool/main/m/mech-cap-utils/mech-cap-utils_0.11.0_amd64.deb
+Size: 388880
+SHA256: 58479ae8eaa2a1a6f6a265b6cff21c319e3cbb7235ee7778f80ccfc6a3e03484
+SHA1: c080bb2d79be1c9dc4a424fe4de53dd3a96d036d
+MD5sum: 4b2946d17167d49be9147de7eaebe856
+Description: MechOS dormant Stage 4 shop clock, countdown timers & reference expansion pack
+ Compiled Dlang x86-64-v2 (zero-AVX) Stage 4 expansion-pack daemon providing offline
+ local time/date/uptime, 16 CLOCK_MONOTONIC countdown timers alerting mechos:bob:responses,
+ UNC/UNF/NPT tap & clearance drill charts, and hardwood shrinkage reference with @AiHint triggers.
+
+Package: mech-cap-virtual-dio
+Version: 0.11.0
+Architecture: amd64
+Depends: valkey-server, systemd
+Maintainer: StructBuild255 <StructBuild255@users.noreply.github.com>
+Priority: optional
+Section: electronics
+Filename: pool/main/m/mech-cap-virtual-dio/mech-cap-virtual-dio_0.11.0_amd64.deb
+Size: 360372
+SHA256: d4487760c3e59d2244d43de8270b1b02ee3ad97ee5a5eeedb97403d144609414
+SHA1: 2f0a98295154c354f5cea47f176a42842c359eaa
+MD5sum: f95511f611b2daebdc9c8978883db87a
+Description: MechOS optional 16-channel virtual DIO simulator capability
+ Compiled Dlang x86-64-v2 (zero-AVX) bench/test simulator capability binary
+ installed dormant under /usr/lib/mechos/bin/ and activated on demand.
+
+Package: mech-cap-whisper
+Version: 0.11.0
+Architecture: amd64
+Depends: valkey-server, systemd, libssl3t64 | libssl3
+Suggests: libopus0
+Maintainer: StructBuild255 <StructBuild255@users.noreply.github.com>
+Priority: optional
+Section: sound
+Filename: pool/main/m/mech-cap-whisper/mech-cap-whisper_0.11.0_amd64.deb
+Size: 576604
+SHA256: b27470604e12f3f782644433c6bdb673b71c661e859cb90bfacd16c71d1c8efd
+SHA1: 9c3001adba8f385006e4f9fd3d589383fc6cb9d9
+MD5sum: 6be7adade61afdb744631b0f493f5b02
+Description: MechOS dormant Mumble voice tap, VAD & Whisper STT Valkey ring buffer
+ Compiled Dlang x86-64-v2 (zero-AVX) singleton capability bridging Murmur TLS
+ audio into whisper-server and publishing transcripts to mechos:transcript:stream.
+
+Package: mech-studiod
+Version: 0.11.0
+Architecture: amd64
+Depends: valkey-server, systemd
+Maintainer: StructBuild255 <StructBuild255@users.noreply.github.com>
+Priority: optional
+Section: admin
+Filename: pool/main/m/mech-studiod/mech-studiod_0.11.0_amd64.deb
+Size: 4369100
+SHA256: dc277944b82c40faeb294a3cefc7cf665d32710d5c87d7b81b9b90c5ab8c9f98
+SHA1: 052bd98c676d2da65d7633fd1052363d9d1cad13
+MD5sum: 049dfffe157f1b4de88bf26b339b1fa0
+Description: MechOS symmetric node orchestrator, :8080 web shell & desktop launcher
+ Single-port Go static binary serving dynamic UI slot concatenation,
+ single-pipe SSE telemetry, SQLite persistence, systemd boot hydration,
+ Valkey memory/client guardrails, and the Mech Studio desktop launcher.
+
+Package: mechos-keyring
+Version: 0.11.0
+Architecture: all
+Maintainer: StructBuild255 <StructBuild255@users.noreply.github.com>
+Priority: optional
+Section: misc
+Filename: pool/main/m/mechos-keyring/mechos-keyring_0.11.0_all.deb
+Size: 1148
+SHA256: c410228ac9c155cef5c4c17f6881f8c264954f7db0a2a1df63dd2a4ad54699ce
+SHA1: 6b7b3e147b40ec273f13a9ad849322028016b875
+MD5sum: 79330b9a191ba3d3821760dd95aacaa4
+Description: MechOS APT archive signing keyring (Ed25519)
+ Public OpenPGP keyring used by Debian APT 3.0 (sqv) to verify
+ packages published in the StructBuild255 MechOS archive.
+
+Package: mechos-node-all
+Version: 0.11.0
+Architecture: amd64
+Depends: mechos-keyring (>= 0.11.0), valkey-server, mech-studiod (>= 0.11.0), mech-cap-ports (>= 0.11.0), mech-cap-engine (>= 0.11.0), mech-cap-basic (>= 0.11.0), mech-cap-gui (>= 0.11.0), mech-cap-intercom (>= 0.11.0), mech-cap-whisper (>= 0.11.0), mech-cap-gpio-boxpc5000 (>= 0.11.0), mech-cap-gpio-egw3001 (>= 0.11.0), mech-cap-gpio-karbon300 (>= 0.11.0), mech-cap-parport (>= 0.11.0), mech-cap-can (>= 0.11.0), mech-cap-serial (>= 0.11.0), mech-cap-sync (>= 0.11.0), mech-cap-desktop (>= 0.11.0), mech-cap-bob (>= 0.11.0), mech-cap-tts (>= 0.11.0), mech-cap-neural (>= 0.11.0), mech-cap-chat (>= 0.11.0), mech-cap-utils (>= 0.11.0), mech-cap-servo-mbtcp (>= 0.11.0)
+Maintainer: StructBuild255 <StructBuild255@users.noreply.github.com>
+Priority: optional
+Section: metapackages
+Filename: pool/main/m/mechos-node-all/mechos-node-all_0.11.0_amd64.deb
+Size: 1004
+SHA256: cd5c966bd1c13fe1b168843ae70423570e354bc0d8874ea00be97d9c134210ac
+SHA1: 7af7b0f907787b1a38aa0a1752d766209a48140c
+MD5sum: da75519088bb46cb65a7e0faed593b48
+Description: MechOS complete production symmetric node meta-package
+ Tracks the complete suite of MechOS core services and dormant production
+ capability binaries so field nodes pull new capabilities cleanly via APT.
+

@@ -1,0 +1,30 @@
+-----BEGIN PGP SIGNED MESSAGE-----
+Hash: SHA512
+
+Origin: StructBuild255
+Label: MechOS
+Suite: stable
+Codename: mechos
+Date: Sat, 02 Jan 2027 13:58:09 UTC
+Architectures: amd64
+Components: main
+Description: MechOS Open-Source Industrial Automation APT Repository
+MD5Sum:
+ 3c146decbd727656a4b7d418e7386b87 18580 main/binary-amd64/Packages
+ d97eba6c58520c9af3e010ecfac8fd69 6238 main/binary-amd64/Packages.gz
+ 4d8940b00b45f53804f3aa249825af05 158 main/binary-amd64/Release
+SHA1:
+ 8d93a4d20e0da2ffc4207fa3869fece432fc3763 18580 main/binary-amd64/Packages
+ be5b1d6f830947d7d32d99539a71ec7579f19561 6238 main/binary-amd64/Packages.gz
+ 6d60be280207fd8b5ea0d330b41e78d8f761d259 158 main/binary-amd64/Release
+SHA256:
+ ccfbd3dc22ae589fa6cbbe962b7000b02232d1c73848cbf77a01ead006a1f3f6 18580 main/binary-amd64/Packages
+ 2771c4c49ead27788fc9a55adf7b50be548d4fc01d9ad1fd7c520f6bd5055f17 6238 main/binary-amd64/Packages.gz
+ 135de81fb78d03601b890c27d80107fc29dcfdc1daee17ddc8ba107174cffbb3 158 main/binary-amd64/Release
+-----BEGIN PGP SIGNATURE-----
+
+iHUEARYKAB0WIQTHEa99fWqPodFG7yxDHyjp+mOmjQUCazkCcQAKCRBDHyjp+mOm
+jUyCAQDiBPB3Bska+aKNfAk4mTNQflSX7reQ9vAhd3R1NX5E1wD/VdIMahKX/8nM
+u7ru+CwHCkAQV+NqyP3JExniBMEePw0=
+=cxlj
+-----END PGP SIGNATURE-----
